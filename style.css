@@ -4,7 +4,7 @@
 }
 
 body {
-    background-color: rgb(12, 65, 96);
+    background-color: rgb(157, 159, 108);
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
     color: white;
@@ -13,7 +13,7 @@ body {
     font-size: 35px;
 }
 .sec1 {
-    background-color: #08263b;
+    background-color: #815806;
     display: flex;
     justify-content: space-between;
     gap: 40px;
@@ -23,8 +23,6 @@ body {
     margin-bottom: 30px;
     border-radius: 60px;
     padding: 20px;
-    box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
-    border: 1px solid rgb(68, 157, 160);
     align-items: center;
 }
 
@@ -34,8 +32,7 @@ body {
     margin-left: 20px;
     font-weight: bold;
     letter-spacing: 2px;
-    color:rgb(0, 255, 251);
-    text-shadow: 0 0 25px rgb(0, 238, 255);
+    color:rgb(155, 255, 32);
     cursor: pointer;
     transition: transform 0.3s;
 }
@@ -50,7 +47,7 @@ body {
 }
 
 .theme-select, .export-html {
-    background-color: rgb(59, 134, 205);
+    background-color: rgb(76, 121, 38);
     border-radius: 20px;
     border: none;
     padding: 10px;
@@ -58,13 +55,11 @@ body {
     color: white;
     font-size: 20px;
     cursor: pointer;
-    box-shadow: 0 0 15px rgba(99, 245, 255, 0.4);
     transition: transform 0.3s, background-color 0.3s;
 }
 
 .theme-select:hover, .export-html:hover {
     transform: scale(1.005) translateY(-3px);
-    background-color: rgb(29, 105, 149);
 }
 
 .create-new{
@@ -76,7 +71,6 @@ body {
     font-weight: bold;
     color: white;
     cursor: pointer;
-    box-shadow: 0 0 15px rgba(99, 245, 255, 0.4);
     transition: transform 0.3s, background-color 0.3s;
 }
 
@@ -86,8 +80,7 @@ body {
 }
 .username{
     cursor: pointer;
-    color: rgb(11, 229, 244);
-    text-shadow: 0 0 25px rgb(11, 229, 244);
+    color: rgb(155, 255, 32);
     transition: transform 0.3s;
     margin-right: 20px;
 }
@@ -104,11 +97,9 @@ body {
 }
 
 .build-sec{
-    border: 1px solid rgb(68, 157, 160);
     border-radius: 20px;
     padding: 30px;
-    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
-    background-color: #09394f;
+    background-color: #5c633f;
     transition: transform 0.3s;
 }
 
@@ -117,11 +108,9 @@ body {
 }
 
 .preview-sec{
-    border: 1px solid rgb(68, 157, 160);
     border-radius: 20px;
     padding: 30px;
-    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
-    background-color: #09394f;
+    background-color: #5c633f;
     transition: transform 0.3s;
 }
 
@@ -143,8 +132,7 @@ body {
 
 .head-h2{
     font-size: 2.8rem;
-    color:rgb(0, 238, 255);
-    text-shadow: 0 0 15px rgb(11, 229, 244);
+    color:rgb(155, 255, 32);
     cursor: pointer;
     transition: transform 0.3s;
     width: fit-content;
@@ -155,49 +143,35 @@ body {
 }
 
 .form-group input, .form-group textarea{
-    background-color: rgb(3, 76, 115);
-    color: white;
+    background-color: 
+    rgb(152, 160, 62);
+    color: rgb(255, 255, 255);
     padding: 10px;
     font-size: 18px;
-    border: 1px solid rgb(68, 157, 160);
     border-radius: 10px;
 }
 
-.form-group input:focus, .form-group textarea:focus{
-    border: 1px solid rgb(0, 255, 255);
-    box-shadow: 0 0 15px rgba(99, 245, 255, 0.4);
-    
-}
-
 input::placeholder, textarea::placeholder{
-    color: rgba(255, 255, 255, 0.705);
+    color: rgba(33, 25, 0, 0.705);
 }
 
 .card-container{
     margin-top: 30px;
-    background-color: #08263b;
-    border: 1px solid rgb(68, 157, 160);
+    background-color: #034032;
     border-radius: 20px;
     padding: 30px;
-    box-shadow: 0 0 25px rgba(99, 245, 255, 0.4);
 }
 
 .card-header h1{
     margin-bottom: 10px;
     font-size: 2.4rem;
-    color: rgb(0, 238, 255);
-    transition: text-shadow 0.3s;
+    color: rgb(155, 255, 32);
     width: fit-content;
-}
-
-.card-header h1:hover{
-    color: rgb(181, 226, 250);
-    text-shadow: 0 0 25px rgba(99, 245, 255, 0.4);
 }
 
 .card-header h3 {
     font-size: 1.5rem;
-    color: rgb(174, 240, 239);
+    color: rgb(176, 237, 21);
     font-weight: bold;
 }
 
@@ -210,7 +184,7 @@ input::placeholder, textarea::placeholder{
 
 .skill-section h4 {
     font-size: 1.5rem;
-    color: rgb(174, 240, 239);
+    color: rgb(155, 255, 32);
     margin-bottom: 10px;
 }
 
@@ -224,19 +198,16 @@ input::placeholder, textarea::placeholder{
 }
 
 #preview-skills li{
-    background-color: rgb(59, 134, 205);
+    background-color: #ad7400;
     padding: 6px 12px;;
     border-radius: 20px;
     font-weight: bold;
-    border: 2px solid rgb(68, 157, 160);
-    box-shadow: 0 0 15px rgba(11, 229, 244, 0.4);
     transition: transform 0.3s, background-color 0.3s;
 }
 
 #preview-skills li:hover{
     transform: scale(1.005) translateY(-4px);
-    box-shadow: 0 0 25px rgba(11, 229, 244, 0.4);
-    background-color: rgb(29, 105, 149);
+    background-color: rgb(96, 88, 10);
 }
 
 .social-section .btn{
@@ -250,13 +221,10 @@ input::placeholder, textarea::placeholder{
     font-weight: bold;
     padding: 12px 25px;
     border-radius: 20px;
-    border: 1px solid rgb(68, 157, 160);
-    transition: transform 0.3s, box-shadow 0.3s;
-    box-shadow: 0 0 15px rgba(11, 229, 244, 0.4);
+    transition: transform 0.3s;
 }
 
 .social-section .btn:hover{
-    box-shadow: 0 0 25px rgba(11, 229, 244, 0.4);
     transform: scale(1.005) translateY(-5px);
     color: white;
 }
@@ -271,20 +239,19 @@ input::placeholder, textarea::placeholder{
     flex: 1;
 }
 .add-btn {
-    background-color: rgb(59, 134, 205);
+    background-color: rgb(61, 90, 8);
     color: white;
     border: none;
     border-radius: 10px;
     padding: 10px 20px;
-    font-size: 16px;
+    font-size: 25px;
     font-weight: bold;
     cursor: pointer;
-    box-shadow: 0 0 15px rgba(99, 245, 255, 0.4);
     transition: transform 0.3s, background-color 0.3s;
 }
 
 .add-btn:hover{
-    background-color: rgb(29, 105, 149);
+    background-color: rgb(158, 201, 15);
     transform: translateY(-3px);
 }
 
@@ -313,8 +280,6 @@ body.light-mode .build-sec,
 body.light-mode .preview-sec,
 body.light-mode .card-container{
     background-color: rgb(233, 244, 255);
-    border: 1px solid #67727e;
-    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
 }
 
 body.light-mode .head-h2,
@@ -337,4 +302,18 @@ body.light-mode .card-body p{
 
 body.light-mode label{
     color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+.author{
+    margin-top: 50px;
+    margin-bottom: 20px;
+    display:block;
+    text-decoration: none;
+    text-align: center;
+    color:#034032;
+    font-size: 30px;
 }

@@ -52,7 +52,7 @@ function buildSkills() {
     skillsArray.forEach((skill, index) => {
         const builderLi = document.createElement('li');
         builderLi.innerHTML = `${skill} <span class="delete-skill" style="cursor: pointer; color: cyan; margin-left: 8px; font-size: 20px;" data-index="${index}">x</span>`;
-        builderLi.style.cssText = "background:rgb(20, 77, 104); padding: 6px 12px; border-radius: 15px; border: 1px solid rgb(68, 157, 160); display: flex; align-items: center;";
+        builderLi.style.cssText = "background:rgb(4, 62, 0); padding: 6px 12px; border-radius: 15px; display: flex; align-items: center;";
         builderSkillsList.appendChild(builderLi);
 
         const previewLi = document.createElement('li');
