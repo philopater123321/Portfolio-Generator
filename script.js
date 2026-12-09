@@ -51,7 +51,7 @@ function buildSkills() {
 
     skillsArray.forEach((skill, index) => {
         const builderLi = document.createElement('li');
-        builderLi.innerHTML = `${skill} <span class="delete-skill" style="cursor: pointer; color: cyan; margin-left: 8px; font-size: 20px;" data-index="${index}">x</span>`;
+        builderLi.innerHTML = `${skill} <span class="delete-skill" style="cursor: pointer; color: red; margin-left: 8px; font-size: 20px;" data-index="${index}">x</span>`;
         builderLi.style.cssText = "background:rgb(4, 62, 0); padding: 6px 12px; border-radius: 15px; display: flex; align-items: center;";
         builderSkillsList.appendChild(builderLi);
 
@@ -107,8 +107,8 @@ createNewBtn.addEventListener('click', () => {
     if(confirm("Are you sure you want to clear everything?")){
         form.reset();
         skillsArray = ['HTML', 'CSS', 'JavaScript'];
-        themeSelect.value = 'Dark';
-        applyTheme('Dark');
+        themeSelect.value = 'Warm';
+        applyTheme('Warm');
         updatePreview();
         buildSkills();
         localStorage.removeItem('myPortfolioData');
@@ -171,7 +171,7 @@ function loadData() {
         bioInput.value = parsed.bio || '';
         githubInput.value = parsed.github || '';
         skillsArray = parsed.skills || ['HTML', 'CSS', 'JavaScript'];
-        themeSelect.value = parsed.theme || 'Dark';
+        themeSelect.value = parsed.theme || 'Warm';
 
         updatePreview();
         buildSkills();
