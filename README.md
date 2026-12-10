@@ -24,3 +24,6 @@
 
 You can access this website throughout this demo url: 
 https://philopater123321.github.io/Portfolio-Generator/
+
+## Important Note:
+I used AI only in writing the export html function, it assisted me to understand the code and I wrote the logic by myself and all the code by myself.
